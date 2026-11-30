@@ -85,11 +85,11 @@ sections:
   - block: collection
     id: talks
     content:
-      title: Talks
+      title: Talks & Outreach
       filters:
         folders:
           - event
-      count: 5
+      count: 6
     design:
       view: date-title-summary
 
