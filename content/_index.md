@@ -36,16 +36,19 @@ sections:
       title: 'Research'
       subtitle: ''
       text: |-
-        I search for and study massive black holes, primarily using multiwavelength, time-domain observations. A few threads running through my work:
+        I search for and study massive black holes using multiwavelength, time-domain observations. Current projects:
 
-        #### 🌀 Tidal disruption events across the spectrum
-        When a star wanders too close to a massive black hole it is torn apart, producing a luminous flare. I use radio surveys like the **VLA Sky Survey (VLASS)** together with optical, infrared, and X-ray data to find TDEs that optical searches miss, and to measure the outflows and jets they launch.
+        #### ⚡ Real-time discovery in Rubin and ZTF
+        I build and run pipelines that sift **10 million+ alerts a night** from the **Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST)** and the **Zwicky Transient Facility (ZTF)** for the rarest transients, especially those in the smallest host galaxies, then lead follow-up with facilities such as **Chandra** and **Gemini**.
 
-        #### 🔭 Hidden and wandering black holes
-        Transients that are offset from galaxy nuclei, or that occur in dwarf galaxies, point to black holes outside the usual places, including candidate intermediate-mass and wandering black holes. These are key tests of how massive black holes are seeded and grow.
+        #### 🔭 Digging below the detection limit
+        I'm leading a deep, stacked search of the ~20 TB ZTF image archive for disruptions by **intermediate-mass black holes** and other rare, slow, faint transients. Co-adding many epochs pushes below the single-image limit, and the search doubles as a methods pathfinder for Rubin/LSST.
 
-        #### 📈 Black hole demographics
-        Large, systematically selected samples let us turn individual flares into population statistics: TDE rates, luminosity functions, and what they imply for the local black hole mass function and for black hole binaries.
+        #### 🌌 What sets the disruption rate?
+        As PI of a **JWST** program, I'm characterizing the host galaxy of a nearby TDE to learn which host properties, down to large-scale galactic structure, control how often stars are torn apart by the central black hole.
+
+        #### 📈 Samples, selection effects, and demographics
+        Systematically selected samples, built in my PhD from radio (VLASS) and optical (ZTF) searches, turn individual flares into population statistics: TDE rates, luminosity functions, and what they imply for black hole demographics. Highlights include the first radio-selected TDE samples and the first repeating partial TDE found in a systematic search.
     design:
       columns: '1'
 
