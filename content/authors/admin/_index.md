@@ -41,9 +41,11 @@ profiles:
     label: GitHub
 
 interests:
-  - Massive black hole formation and evolution
+  - Massive black hole formation and growth
   - Tidal disruption events
-  - Radio, optical & X-ray time-domain surveys
+  - Rare-event searches in Rubin and ZTF
+  - Selection effects and survey demographics
+  - Multiwavelength follow-up of transients
   - Off-nuclear and wandering black holes
 
 education:
@@ -57,8 +59,10 @@ education:
     date_end: 2020-06-02
 ---
 
-I am a joint **KIPAC Kavli Postdoctoral Fellow** at Stanford and **MultiRAPTOR Postdoctoral Fellow** at UC Berkeley. I study how massive black holes form, grow, and interact with their surroundings, using multiwavelength, time-domain observations to find black holes that are otherwise hidden.
+I am a joint **MultiRAPTOR Postdoctoral Fellow** at UC Berkeley and **Kavli Postdoctoral Fellow** at Stanford/KIPAC. I study how massive black holes form and grow by catching them in the act of tearing apart a passing star: a **tidal disruption event** (TDE), which shows up as a brief, faint flare.
 
-Much of my work uses wide-field surveys, from the VLA Sky Survey (VLASS) in the radio to optical and X-ray facilities, to discover **tidal disruption events** (TDEs), where a star is torn apart by a black hole, and other unusual nuclear and off-nuclear transients. These flares let us probe quiescent and wandering black holes in galaxies we couldn't otherwise study.
+These events are vastly outnumbered by artifacts, supernovae, and ordinary variability, so much of my work is finding rare signals in large, noisy survey data. I build discovery pipelines that run in real time over **10 million+ alerts a night** from the **Vera C. Rubin Observatory** and the **Zwicky Transient Facility (ZTF)**, and retrospectively over ~20 TB of archival ZTF images. I then lead the follow-up, with facilities including **JWST**, **Chandra**, and **Gemini**, to work out what each discovery is.
+
+I care a lot about selection effects: a sample is only as good as your model of how it was assembled, so my papers spend as much effort on what a search *couldn't* find as on what it did.
 
 I received my PhD in Astronomy from Caltech in 2025, advised by Vikram Ravi, with a thesis on [*Expanding the Landscape of Tidal Disruption Events*](https://doi.org/10.7907/ef07-a146). Before that, I earned my AB in Physics at Princeton.
