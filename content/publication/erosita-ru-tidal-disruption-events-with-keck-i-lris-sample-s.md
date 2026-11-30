@@ -4,7 +4,7 @@ authors:
   - "Zirui Zhang"
   - "Yuhan Yao"
   - "Marat Gilfanov"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2025-12-13'

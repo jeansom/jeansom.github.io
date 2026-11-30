@@ -4,7 +4,7 @@ authors:
   - "Yashvi Sharma"
   - "Jesper Sollerman"
   - "Shrinivas R. Kulkarni"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2024-02-05'

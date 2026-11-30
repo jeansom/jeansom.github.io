@@ -4,7 +4,7 @@ authors:
   - "Yuhan Yao"
   - "Muryel Guolo"
   - "Francesco Tombesi"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2024-05-18'

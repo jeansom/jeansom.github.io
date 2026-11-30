@@ -4,7 +4,7 @@ authors:
   - "Liam Connor"
   - "Vikram Ravi"
   - "Morgan Catha"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2023-02-28'

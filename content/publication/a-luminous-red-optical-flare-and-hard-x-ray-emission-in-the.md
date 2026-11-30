@@ -4,7 +4,7 @@ authors:
   - "Anna Y. Q. Ho"
   - "Yuhan Yao"
   - "Tatsuya Matsumoto"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2025-02-11'

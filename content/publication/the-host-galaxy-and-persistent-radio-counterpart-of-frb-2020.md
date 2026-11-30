@@ -4,7 +4,7 @@ authors:
   - "Vikram Ravi"
   - "Casey J. Law"
   - "Dongzi Li"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2021-06-17'

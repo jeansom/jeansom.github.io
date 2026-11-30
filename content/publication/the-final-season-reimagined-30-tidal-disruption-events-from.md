@@ -4,7 +4,7 @@ authors:
   - "Erica Hammerstein"
   - "Sjoert van Velzen"
   - "Suvi Gezari"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2022-03-03'

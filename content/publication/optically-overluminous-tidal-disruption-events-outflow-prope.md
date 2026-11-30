@@ -4,7 +4,7 @@ authors:
   - "Yuhan Yao"
   - "Kate D. Alexander"
   - "Wenbin Lu"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2025-07-08'

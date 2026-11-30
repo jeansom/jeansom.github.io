@@ -4,7 +4,7 @@ authors:
   - "Jakob T. Faber"
   - "Vikram Ravi"
   - "Stella Koch Ocker"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2024-05-23'

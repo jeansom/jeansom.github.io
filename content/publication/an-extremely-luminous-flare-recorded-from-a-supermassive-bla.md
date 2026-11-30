@@ -4,7 +4,7 @@ authors:
   - "Matthew J. Graham"
   - "Barry McKernan"
   - "K. E. Saavik Ford"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2025-11-04'

@@ -4,7 +4,7 @@ authors:
   - "Itai Sfaradi"
   - "Ryan Chornock"
   - "Yuhan Yao"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2026-09-28'

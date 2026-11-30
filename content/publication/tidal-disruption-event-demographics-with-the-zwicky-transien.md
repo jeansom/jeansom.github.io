@@ -4,7 +4,7 @@ authors:
   - "Yuhan Yao"
   - "Vikram Ravi"
   - "Suvi Gezari"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2023-03-12'

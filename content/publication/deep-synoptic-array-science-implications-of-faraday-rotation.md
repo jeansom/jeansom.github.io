@@ -4,7 +4,7 @@ authors:
   - "Myles B. Sherman"
   - "Liam Connor"
   - "Vikram Ravi"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2023-08-13'

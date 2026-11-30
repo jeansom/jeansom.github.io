@@ -4,7 +4,7 @@ authors:
   - "Peter G. Boorman"
   - "Jir'i Svoboda"
   - "Daniel Stern"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2025-05-13'

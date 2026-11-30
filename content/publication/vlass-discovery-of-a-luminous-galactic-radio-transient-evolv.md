@@ -4,7 +4,7 @@ authors:
   - "Jessie M. Miller"
   - "Gregg Hallinan"
   - "Dillon Dong"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2026-08-21'

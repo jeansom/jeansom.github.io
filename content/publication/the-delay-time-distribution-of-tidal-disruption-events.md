@@ -4,7 +4,7 @@ authors:
   - "Margaret Shepherd"
   - "K. Decker French"
   - "Nicholas C. Stone"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2026-04-06'

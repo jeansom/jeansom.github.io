@@ -4,7 +4,7 @@ authors:
   - "Robert Stein"
   - "Jonathan Carney"
   - "Charlotte Ward"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2026-02-10'

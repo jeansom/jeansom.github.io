@@ -4,7 +4,7 @@ authors:
   - "Cameron Lemon"
   - "Ariel Goobar"
   - "Joel Johansson"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2026-04-09'

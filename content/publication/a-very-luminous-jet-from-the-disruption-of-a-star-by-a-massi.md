@@ -4,7 +4,7 @@ authors:
   - "Igor Andreoni"
   - "Michael W Coughlin"
   - "Daniel A Perley"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2022-11-30'

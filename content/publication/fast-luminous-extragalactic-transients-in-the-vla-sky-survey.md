@@ -4,7 +4,7 @@ authors:
   - "Kritti Sharma"
   - "Vikram Ravi"
   - "Dillon Z. Dong"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2025-06-05'

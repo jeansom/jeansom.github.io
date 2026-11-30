@@ -4,7 +4,7 @@ authors:
   - "Kritti Sharma"
   - "Vikram Ravi"
   - "Liam Connor"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2024-10-01'

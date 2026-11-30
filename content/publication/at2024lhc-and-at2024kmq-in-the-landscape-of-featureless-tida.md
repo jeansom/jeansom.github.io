@@ -4,7 +4,7 @@ authors:
   - "Yuhan Yao"
   - "Ryan Chornock"
   - "Andrew Mummery"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2026-02-25'

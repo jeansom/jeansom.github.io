@@ -4,7 +4,7 @@ authors:
   - "A. C. S. Readhead"
   - "V. Ravi"
   - "R. D. Blandford"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2023-03-20'

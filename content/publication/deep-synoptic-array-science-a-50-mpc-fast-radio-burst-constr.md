@@ -4,7 +4,7 @@ authors:
   - "Vikram Ravi"
   - "Morgan Catha"
   - "Ge Chen"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2023-01-03'

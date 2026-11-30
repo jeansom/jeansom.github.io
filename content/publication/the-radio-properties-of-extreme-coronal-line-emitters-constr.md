@@ -4,7 +4,7 @@ authors:
   - "Noah Franz"
   - "Kate D. Alexander"
   - "Collin T. Christy"
-  - "..."
+  - "…"
   - "admin"
   - "..."
 date: '2026-07-10'
