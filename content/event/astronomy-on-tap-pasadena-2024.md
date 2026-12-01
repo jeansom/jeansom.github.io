@@ -7,7 +7,7 @@ address:
   city: Pasadena
   region: CA
   country: United States
-summary: 'Public talk on the origins of supermassive black holes. 🎥 Video available.'
+summary: 'Public talk on the origins of supermassive black holes. Video available.'
 date: '2024-05-20T19:30:00-07:00'
 date_end: '2024-05-20T21:30:00-07:00'
 all_day: false

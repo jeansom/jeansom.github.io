@@ -7,7 +7,7 @@ address:
   city: Pasadena
   region: CA
   country: United States
-summary: 'Public lecture on what happens when black holes get fed. 🎥 Video available.'
+summary: 'Public lecture on what happens when black holes get fed. Video available.'
 date: '2025-04-04T20:00:00-07:00'
 date_end: '2025-04-04T22:00:00-07:00'
 all_day: false
