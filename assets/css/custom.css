@@ -1,0 +1,2 @@
+/* Prevent card hover backgrounds from causing sideways scroll on phones */
+html, body { overflow-x: clip; }
