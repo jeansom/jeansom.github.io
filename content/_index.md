@@ -39,13 +39,13 @@ sections:
         I search for and study massive black holes using multiwavelength, time-domain observations. Current projects:
 
         #### ⚡ Real-time discovery in Rubin and ZTF
-        I build and run pipelines that sift **10 million+ alerts a night** from the **Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST)** and the **Zwicky Transient Facility (ZTF)** for the rarest transients, especially those in the smallest host galaxies, then lead follow-up with facilities such as **Chandra** and **Gemini**.
+        I build and run pipelines that sift 10 million+ alerts a night from the Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST) and the Zwicky Transient Facility (ZTF) for the rarest transients, especially those in the smallest host galaxies, then lead follow-up with facilities such as Chandra and Gemini.
 
         #### 🔭 Digging below the detection limit
-        I'm leading a deep, stacked search of the ~20 TB ZTF image archive for disruptions by **intermediate-mass black holes** and other rare, slow, faint transients. Co-adding many epochs pushes below the single-image limit, and the search doubles as a methods pathfinder for Rubin/LSST.
+        I'm leading a deep, stacked search of the ~20 TB ZTF image archive for disruptions by intermediate-mass black holes and other rare, slow, faint transients. Co-adding many epochs pushes below the single-image limit, and the search doubles as a methods pathfinder for Rubin/LSST.
 
         #### 🌌 What sets the disruption rate?
-        As PI of a **JWST** program, I'm characterizing the host galaxy of a nearby TDE to learn which host properties, down to large-scale galactic structure, control how often stars are torn apart by the central black hole.
+        As PI of a JWST program, I'm characterizing the host galaxy of a nearby TDE to learn which host properties, down to large-scale galactic structure, control how often stars are torn apart by the central black hole.
 
         #### 📈 Samples, selection effects, and demographics
         Systematically selected samples, built in my PhD from radio (VLASS) and optical (ZTF) searches, turn individual flares into population statistics: TDE rates, luminosity functions, and what they imply for black hole demographics. Highlights include the first radio-selected TDE samples and the first repeating partial TDE found in a systematic search.
@@ -88,14 +88,14 @@ sections:
       title: 'Honors & Awards'
       subtitle: ''
       text: |-
-        - **Kavli Postdoctoral Fellowship**, KIPAC, Stanford University (2025)
-        - **MultiRAPTOR Postdoctoral Fellowship**, UC Berkeley (2025)
-        - **Garmire Scholar** (2024)
-        - **Caltech Graduate Student Council Mentorship Award** (2023)
-        - **Keck Institute for Space Studies (KISS) Affiliate** (2022)
-        - **NSF Graduate Research Fellowship** (2021–2023)
-        - **Allen G. Shenstone Prizes** for Academic and Research Excellence, Princeton University (2018, 2019)
-        - **Bell-Burnell Award** (2018)
+        - Kavli Postdoctoral Fellowship, KIPAC, Stanford University (2025)
+        - MultiRAPTOR Postdoctoral Fellowship, UC Berkeley (2025)
+        - Garmire Scholar (2024)
+        - Caltech Graduate Student Council Mentorship Award (2023)
+        - Keck Institute for Space Studies (KISS) Affiliate (2022)
+        - NSF Graduate Research Fellowship (2021–2023)
+        - Allen G. Shenstone Prizes for Academic and Research Excellence, Princeton University (2018, 2019)
+        - Bell-Burnell Award (2018)
     design:
       columns: '1'
 
@@ -116,7 +116,7 @@ sections:
       title: 'Contact'
       subtitle: ''
       text: |-
-        The best way to reach me is by email: **jsomalwar [at] berkeley [dot] edu**. I'm always happy to hear from prospective collaborators and students interested in transients and black holes.
+        The best way to reach me is by email: jsomalwar [at] berkeley [dot] edu. I'm always happy to hear from prospective collaborators and students interested in transients and black holes.
     design:
       columns: '1'
 
