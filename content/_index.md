@@ -36,19 +36,19 @@ sections:
       title: 'Research'
       subtitle: ''
       text: |-
-        I search for and study massive black holes using multiwavelength, time-domain observations. Current projects:
+        I search for and study massive black holes using multiwavelength, time-domain observations.
 
-        #### ⚡ Real-time discovery in Rubin and ZTF
+        #### Real-time discovery in Rubin and ZTF
         I build and run pipelines that sift 10 million+ alerts a night from the Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST) and the Zwicky Transient Facility (ZTF) for the rarest transients, especially those in the smallest host galaxies, then lead follow-up with facilities such as Chandra and Gemini.
 
-        #### 🔭 Digging below the detection limit
+        #### Digging below the detection limit
         I'm leading a deep, stacked search of the ~20 TB ZTF image archive for disruptions by intermediate-mass black holes and other rare, slow, faint transients. Co-adding many epochs pushes below the single-image limit, and the search doubles as a methods pathfinder for Rubin/LSST.
 
-        #### 🌌 What sets the disruption rate?
+        #### What sets the disruption rate?
         As PI of a JWST program, I'm characterizing the host galaxy of a nearby TDE to learn which host properties, down to large-scale galactic structure, control how often stars are torn apart by the central black hole.
 
-        #### 📈 Samples, selection effects, and demographics
-        Systematically selected samples, built in my PhD from radio (VLASS) and optical (ZTF) searches, turn individual flares into population statistics: TDE rates, luminosity functions, and what they imply for black hole demographics. Highlights include the first radio-selected TDE samples and the first repeating partial TDE found in a systematic search.
+        #### Samples, selection effects, and demographics
+        During my PhD, I built systematically selected samples from radio (VLASS) and optical (ZTF) searches to turn individual flares into population statistics: TDE rates, luminosity functions, and what they imply for black hole demographics. Highlights include the first radio-selected TDE samples and the first repeating partial TDE found in a systematic search.
     design:
       columns: '1'
 
