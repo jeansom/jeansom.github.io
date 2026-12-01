@@ -82,6 +82,23 @@ sections:
     design:
       view: citation
 
+  - block: markdown
+    id: awards
+    content:
+      title: 'Honors & Awards'
+      subtitle: ''
+      text: |-
+        - **Kavli Postdoctoral Fellowship**, KIPAC, Stanford University (2025)
+        - **MultiRAPTOR Postdoctoral Fellowship**, UC Berkeley (2025)
+        - **Garmire Scholar** (2024)
+        - **Caltech Graduate Student Council Mentorship Award** (2023)
+        - **Keck Institute for Space Studies (KISS) Affiliate** (2022)
+        - **NSF Graduate Research Fellowship** (2021–2023)
+        - **Allen G. Shenstone Prizes** for Academic and Research Excellence, Princeton University (2018, 2019)
+        - **Bell-Burnell Award** (2018)
+    design:
+      columns: '1'
+
   - block: collection
     id: talks
     content:
