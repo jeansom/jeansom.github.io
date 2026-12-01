@@ -59,10 +59,10 @@ education:
     date_end: 2020-06-02
 ---
 
-I am a joint **MultiRAPTOR Postdoctoral Fellow** at UC Berkeley and **Kavli Postdoctoral Fellow** at Stanford/KIPAC. I study how massive black holes form and grow by catching them in the act of tearing apart a passing star: a **tidal disruption event** (TDE), which shows up as a brief, faint flare.
+I am a joint MultiRAPTOR Postdoctoral Fellow at UC Berkeley and Kavli Postdoctoral Fellow at Stanford/KIPAC. I study how massive black holes form and grow by catching them in the act of tearing apart a passing star: a tidal disruption event (TDE), which shows up as a brief, faint flare.
 
-These events are vastly outnumbered by artifacts, supernovae, and ordinary variability, so much of my work is finding rare signals in large, noisy survey data. I build discovery pipelines that run in real time over **10 million+ alerts a night** from the **Vera C. Rubin Observatory** and the **Zwicky Transient Facility (ZTF)**, and retrospectively over ~20 TB of archival ZTF images. I then lead the follow-up, with facilities including **JWST**, **Chandra**, and **Gemini**, to work out what each discovery is.
+These events are vastly outnumbered by artifacts, supernovae, and ordinary variability, so much of my work is finding rare signals in large, noisy survey data. I build discovery pipelines that run in real time over 10 million+ alerts a night from the Vera C. Rubin Observatory and the Zwicky Transient Facility (ZTF), and retrospectively over ~20 TB of archival ZTF images. I then lead the follow-up, with facilities including JWST, Chandra, and Gemini, to work out what each discovery is.
 
-I care a lot about selection effects: a sample is only as good as your model of how it was assembled, so my papers spend as much effort on what a search *couldn't* find as on what it did.
+I care a lot about selection effects: a sample is only as good as your model of how it was assembled, so my papers spend as much effort on what a search couldn't find as on what it did.
 
-I received my PhD in Astronomy from Caltech in 2025, advised by Vikram Ravi, with a thesis on [*Expanding the Landscape of Tidal Disruption Events*](https://doi.org/10.7907/ef07-a146). Before that, I earned my AB in Physics at Princeton.
+I received my PhD in Astronomy from Caltech in 2025, advised by Vikram Ravi, with a thesis on [Expanding the Landscape of Tidal Disruption Events](https://doi.org/10.7907/ef07-a146). Before that, I earned my AB in Physics at Princeton.
