@@ -11,9 +11,12 @@ main:
   - name: Papers
     url: publication/
     weight: 12
+  - name: Awards
+    url: /#awards
+    weight: 13
   - name: Talks
     url: /#talks
-    weight: 13
+    weight: 14
   # - name: News
   #   url: /#news
   #   weight: 14
